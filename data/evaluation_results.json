@@ -1,0 +1,156 @@
+{
+  "evaluated_at": "2026-12-27T18:51:03.662087+00:00",
+  "questions": 9,
+  "passed": 9,
+  "hit_at_1": 1,
+  "recall_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "avg_retrieval_ms": 11.67,
+  "cases": [
+    {
+      "question": "How many sick leave days?",
+      "expected": [
+        "employee_handbook.pdf, page 1"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 1",
+        "employee_handbook.pdf, page 2",
+        "benefits_policy.pdf, page 1"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 10.15,
+      "passed": true
+    },
+    {
+      "question": "Who approves leave requests?",
+      "expected": [
+        "employee_handbook.pdf, page 1"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 1",
+        "employee_handbook.pdf, page 2",
+        "benefits_policy.pdf, page 1"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 12.0,
+      "passed": true
+    },
+    {
+      "question": "What are the office hours?",
+      "expected": [
+        "employee_handbook.pdf, page 2"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 2",
+        "employee_handbook.pdf, page 1",
+        "employee_handbook.pdf, page 3"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 11.37,
+      "passed": true
+    },
+    {
+      "question": "How often can employees work remotely?",
+      "expected": [
+        "employee_handbook.pdf, page 2"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 2",
+        "employee_handbook.pdf, page 1",
+        "benefits_policy.pdf, page 1"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 9.82,
+      "passed": true
+    },
+    {
+      "question": "What is required to reset a password?",
+      "expected": [
+        "employee_handbook.pdf, page 3"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 3",
+        "employee_handbook.pdf, page 2",
+        "employee_handbook.pdf, page 1"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 12.62,
+      "passed": true
+    },
+    {
+      "question": "Who handles technical issues?",
+      "expected": [
+        "employee_handbook.pdf, page 3"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 3",
+        "employee_handbook.pdf, page 2",
+        "employee_handbook.pdf, page 1"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 12.86,
+      "passed": true
+    },
+    {
+      "question": "What is the annual training allowance?",
+      "expected": [
+        "benefits_policy.pdf, page 1"
+      ],
+      "retrieved": [
+        "benefits_policy.pdf, page 1",
+        "employee_handbook.pdf, page 1",
+        "employee_handbook.pdf, page 2"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 11.38,
+      "passed": true
+    },
+    {
+      "question": "Do employees receive health insurance?",
+      "expected": [
+        "benefits_policy.pdf, page 1"
+      ],
+      "retrieved": [
+        "benefits_policy.pdf, page 1",
+        "employee_handbook.pdf, page 1",
+        "employee_handbook.pdf, page 2"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 10.9,
+      "passed": true
+    },
+    {
+      "question": "How many sick leave days and what training allowance?",
+      "expected": [
+        "employee_handbook.pdf, page 1",
+        "benefits_policy.pdf, page 1"
+      ],
+      "retrieved": [
+        "employee_handbook.pdf, page 1",
+        "benefits_policy.pdf, page 1",
+        "employee_handbook.pdf, page 2"
+      ],
+      "recall_at_3": 1.0,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": 1,
+      "time_ms": 13.96,
+      "passed": true
+    }
+  ]
+}
